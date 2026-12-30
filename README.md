@@ -1,9 +1,9 @@
-<h1 align="center">Hey <img src="https://raw.githubusercontent.com/SP-XD/SP-XD/refs/heads/main/images/Developer.gif" height="30px" width="30px"> I'm Sundareswaran K</h1>
+<h1 align="center">Hey, I'm Sundareswaran K</h1>
 
 <img src="https://i.pinimg.com/originals/42/b4/22/42b4229a9ec3145edaa895b2415dd720.gif" alt="Banner" width="100%" />
 
 ## 📌 About Me
-- 💡 <em><em>✏️ A sentence about you and what you do.</em></em>
+- 💡 <em><em>Still discovering what I'm aiming to achieve in the near future</em></em>
 
 ## 📊 GitHub Stats & Trophies
 <p align="center">
@@ -49,5 +49,3 @@
 </div>
 
 <p align="center"><sub>Sundareswaran K</sub></p>
-
-<p align="center"><sub>Sundareswaran K · <a href="https://www.gitskins.com/readme-generator?template=community-data-science-5h56">Data Science</a> template by <a href="https://www.gitskins.com/creators/Jyotirmay-ai">@Jyotirmay-ai</a> · generated with <a href="https://www.gitskins.com/github-profile-readme-generator?utm_source=github_readme&amp;utm_medium=readme&amp;utm_campaign=footer&amp;utm_content=sundareswaran816">GitSkins</a></sub></p>
